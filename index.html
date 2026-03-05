@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Polaris Solar Estimator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="logo.svg" class="logo">
+
+<a href="tel:+919884098808" class="consult">Free Consultation</a>
+
+</header>
+
+<section class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>Save <span>₹15 Lakhs</span> With Solar</h1>
+
+<p>Check Your Solar Savings in 30 Seconds</p>
+
+<div class="progress">
+
+<div id="bar"></div>
+
+</div>
+
+<div class="card">
+
+<!-- STEP 1 -->
+
+<div id="step1">
+
+<h2>Select Your City</h2>
+
+<select id="city">
+
+<option>Chennai</option>
+<option>Chengalpattu</option>
+<option>Kanchipuram</option>
+<option>Tiruvallur</option>
+
+</select>
+
+<button onclick="nextStep()">Next</button>
+
+</div>
+
+<!-- STEP 2 -->
+
+<div id="step2" class="hidden">
+
+<h2>Enter Monthly EB Bill</h2>
+
+<input type="number" id="bill" placeholder="₹ 5000">
+
+<div class="buttons">
+
+<button onclick="prevStep()">Back</button>
+
+<button onclick="openLead()">Calculate</button>
+
+</div>
+
+</div>
+
+<!-- LEAD POPUP -->
+
+<div id="leadPopup" class="hidden">
+
+<h3>Enter Your Details</h3>
+
+<input id="name" placeholder="Full Name">
+
+<input id="phone" placeholder="Phone Number">
+
+<button onclick="submitLead()">Show My Savings</button>
+
+</div>
+
+<!-- RESULT -->
+
+<div id="result" class="hidden">
+
+<h2>Recommended Solar System</h2>
+
+<div class="grid">
+
+<div>
+
+<h3 id="kw"></h3>
+<p>Solar System</p>
+
+</div>
+
+<div>
+
+<h3 id="save"></h3>
+<p>25 Year Savings</p>
+
+</div>
+
+<div>
+
+<h3 id="subsidy"></h3>
+<p>Gov Subsidy</p>
+
+</div>
+
+<div>
+
+<h3 id="payback"></h3>
+<p>Payback</p>
+
+</div>
+
+<div>
+
+<h3 id="roof"></h3>
+<p>Roof Space</p>
+
+</div>
+
+</div>
+
+<canvas id="chart"></canvas>
+
+<button class="pdfbtn" onclick="downloadPDF()">Download Solar Report</button>
+
+<div class="trust">
+
+<p>✔ Govt Subsidy Assistance</p>
+<p>✔ 25-Year Warranty</p>
+<p>✔ Free Site Visit</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Book Free Solar Consultation</h2>
+
+<a href="tel:+919884098808">📞 +91 98840 98808</a>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
